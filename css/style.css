@@ -113,13 +113,14 @@ body {
     flex-shrink: 0;
 }
 
-.habilidades-blandas-aside li,
-.idiomas-aside li {
+#barra-lateral .habilidades-blandas-aside li,
+#barra-lateral .idiomas-aside li {
     line-height: 1.4;
     display: list-item;
     list-style-type: square;
     margin-left: 18px;
     gap: 0;
+    word-break: normal;
 }
 
 /* ==========================================================================
