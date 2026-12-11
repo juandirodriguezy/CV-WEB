@@ -56,3 +56,4 @@ Hoja de vida (normal)/
 * 💬 WhatsApp: [+57 310 669 0137](https://wa.me/573106690137)
 * 💼 [LinkedIn](https://www.linkedin.com/in/juan-rodriguez-3b2589450)
 * 💻 [GitHub](https://github.com/juandirodriguezy)
+* 🌐 [Portafolio Web](https://juandirodriguezy.github.io/Portafolio/)
